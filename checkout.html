@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Complete your Nova Mobile order with delivery, store pickup and secure online payment options."
+    >
+
+    <title>Checkout | Nova Mobile</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="checkout-page">
+
+    <!-- Announcement -->
+    <div class="announcement-bar">
+        <p>
+            Free Abu Dhabi delivery on orders over AED 250
+        </p>
+
+        <a href="index.html">
+            Continue Shopping
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </span>
+
+                <span class="logo-text">
+                    <strong>NOVA</strong>
+                    <small>MOBILE</small>
+                </span>
+            </a>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Home</a>
+                <a href="index.html#phones">New Phones</a>
+                <a href="used.html">Used Phones</a>
+                <a href="index.html#accessories">Accessories</a>
+                <a href="index.html#repairs">Repairs</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a
+                    href="checkout.html"
+                    class="nav-icon-button cart-button"
+                    aria-label="Open checkout"
+                >
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount">0</span>
+                </a>
+
+                <a
+                    href="index.html#phones"
+                    class="nav-cta"
+                >
+                    Continue Shopping
+                </a>
+            </div>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Open navigation menu"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Checkout Hero -->
+        <section class="checkout-hero">
+            <div class="container checkout-hero-content">
+
+                <div>
+                    <span class="eyebrow">
+                        Secure checkout
+                    </span>
+
+                    <h1>
+                        Complete your
+                        <span>order.</span>
+                    </h1>
+
+                    <p>
+                        Review your items, choose delivery or store
+                        pickup and select your preferred payment method.
+                    </p>
+                </div>
+
+                <div class="checkout-security">
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <div>
+                        <strong>Protected Checkout</strong>
+                        <span>
+                            Payment details are handled securely
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Checkout -->
+        <section class="checkout-section">
+            <div class="container checkout-layout">
+
+                <!-- Checkout Form -->
+                <div class="checkout-main">
+
+                    <form id="checkoutForm">
+
+                        <!-- Customer Information -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-card-heading">
+                                <span class="checkout-step">1</span>
+
+                                <div>
+                                    <h2>Customer Information</h2>
+
+                                    <p>
+                                        Enter the contact details for
+                                        this order.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="customerName">
+                                        Full name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="customerName"
+                                        placeholder="Enter your full name"
+                                        autocomplete="name"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="customerPhone">
+                                        Phone number
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="customerPhone"
+                                        placeholder="+971 50 000 0000"
+                                        autocomplete="tel"
+                                        required
+                                    >
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+                                <label for="customerEmail">
+                                    Email address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="customerEmail"
+                                    placeholder="you@example.com"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                        </section>
+
+                        <!-- Fulfilment -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-card-heading">
+                                <span class="checkout-step">2</span>
+
+                                <div>
+                                    <h2>Delivery Method</h2>
+
+                                    <p>
+                                        Choose delivery or free store
+                                        pickup.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="delivery-options">
+
+                                <label class="delivery-option active">
+                                    <input
+                                        type="radio"
+                                        name="fulfilment"
+                                        value="delivery"
+                                        checked
+                                    >
+
+                                    <span class="delivery-option-icon">
+                                        <i class="fa-solid fa-truck-fast"></i>
+                                    </span>
+
+                                    <span class="delivery-option-content">
+                                        <strong>Home Delivery</strong>
+
+                                        <small>
+                                            AED 20 or free over AED 250
+                                        </small>
+                                    </span>
+
+                                    <span class="delivery-option-price">
+                                        AED 20
+                                    </span>
+                                </label>
+
+                                <label class="delivery-option">
+                                    <input
+                                        type="radio"
+                                        name="fulfilment"
+                                        value="pickup"
+                                    >
+
+                                    <span class="delivery-option-icon">
+                                        <i class="fa-solid fa-store"></i>
+                                    </span>
+
+                                    <span class="delivery-option-content">
+                                        <strong>Store Pickup</strong>
+
+                                        <small>
+                                            Collect from Nova Mobile
+                                        </small>
+                                    </span>
+
+                                    <span class="delivery-option-price">
+                                        Free
+                                    </span>
+                                </label>
+
+                            </div>
+
+                            <!-- Delivery Address -->
+                            <div
+                                class="delivery-address"
+                                id="deliveryAddress"
+                            >
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+                                        <label for="emirate">
+                                            Emirate
+                                        </label>
+
+                                        <select id="emirate" required>
+                                            <option value="">
+                                                Select emirate
+                                            </option>
+
+                                            <option value="Abu Dhabi">
+                                                Abu Dhabi
+                                            </option>
+
+                                            <option value="Dubai">
+                                                Dubai
+                                            </option>
+
+                                            <option value="Sharjah">
+                                                Sharjah
+                                            </option>
+
+                                            <option value="Ajman">
+                                                Ajman
+                                            </option>
+
+                                            <option value="Umm Al Quwain">
+                                                Umm Al Quwain
+                                            </option>
+
+                                            <option value="Ras Al Khaimah">
+                                                Ras Al Khaimah
+                                            </option>
+
+                                            <option value="Fujairah">
+                                                Fujairah
+                                            </option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="area">
+                                            Area
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="area"
+                                            placeholder="Example: Al Khalidiyah"
+                                            required
+                                        >
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="streetAddress">
+                                        Street and building
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="streetAddress"
+                                        placeholder="Street, building name or villa number"
+                                        autocomplete="street-address"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group">
+                                        <label for="unitNumber">
+                                            Apartment or villa
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="unitNumber"
+                                            placeholder="Apartment, office or villa"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="deliveryTime">
+                                            Preferred time
+                                        </label>
+
+                                        <select id="deliveryTime">
+                                            <option value="Any time">
+                                                Any time
+                                            </option>
+
+                                            <option value="Morning">
+                                                Morning
+                                            </option>
+
+                                            <option value="Afternoon">
+                                                Afternoon
+                                            </option>
+
+                                            <option value="Evening">
+                                                Evening
+                                            </option>
+                                        </select>
+                                    </div>
+
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="deliveryInstructions">
+                                        Delivery instructions
+                                    </label>
+
+                                    <textarea
+                                        id="deliveryInstructions"
+                                        rows="3"
+                                        placeholder="Landmark, gate instructions or other notes"
+                                    ></textarea>
+                                </div>
+
+                            </div>
+
+                            <!-- Pickup Information -->
+                            <div
+                                class="pickup-information"
+                                id="pickupInformation"
+                                hidden
+                            >
+                                <div class="pickup-location">
+                                    <i class="fa-solid fa-location-dot"></i>
+
+                                    <div>
+                                        <strong>Nova Mobile Store</strong>
+
+                                        <p>
+                                            Al Khalidiyah, Abu Dhabi,
+                                            United Arab Emirates
+                                        </p>
+
+                                        <small>
+                                            You will be contacted when
+                                            your order is ready.
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </section>
+
+                        <!-- Payment -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-card-heading">
+                                <span class="checkout-step">3</span>
+
+                                <div>
+                                    <h2>Payment Method</h2>
+
+                                    <p>
+                                        Choose how you would like to pay.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="payment-options">
+
+                                <label class="payment-option active">
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="online"
+                                        checked
+                                    >
+
+                                    <span class="payment-option-icon">
+                                        <i class="fa-solid fa-credit-card"></i>
+                                    </span>
+
+                                    <span>
+                                        <strong>Online Payment</strong>
+
+                                        <small>
+                                            Visa, Mastercard or digital wallet
+                                        </small>
+                                    </span>
+
+                                    <span class="payment-card-icons">
+                                        <i class="fa-brands fa-cc-visa"></i>
+                                        <i class="fa-brands fa-cc-mastercard"></i>
+                                    </span>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="cash"
+                                    >
+
+                                    <span class="payment-option-icon">
+                                        <i class="fa-solid fa-money-bill-wave"></i>
+                                    </span>
+
+                                    <span>
+                                        <strong>Cash on Delivery</strong>
+
+                                        <small>
+                                            Pay when your order arrives
+                                        </small>
+                                    </span>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="store"
+                                    >
+
+                                    <span class="payment-option-icon">
+                                        <i class="fa-solid fa-store"></i>
+                                    </span>
+
+                                    <span>
+                                        <strong>Pay in Store</strong>
+
+                                        <small>
+                                            Available with store pickup
+                                        </small>
+                                    </span>
+                                </label>
+
+                            </div>
+
+                            <div
+                                class="online-payment-notice"
+                                id="onlinePaymentNotice"
+                            >
+                                <i class="fa-solid fa-lock"></i>
+
+                                <div>
+                                    <strong>
+                                        Secure hosted payment
+                                    </strong>
+
+                                    <p>
+                                        After confirming the order, you
+                                        will be redirected to a secure
+                                        payment provider. Card information
+                                        should never be collected directly
+                                        in this static website.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </section>
+
+                        <!-- Order Notes -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-card-heading">
+                                <span class="checkout-step">4</span>
+
+                                <div>
+                                    <h2>Order Notes</h2>
+
+                                    <p>
+                                        Add any product or order requests.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="orderNotes">
+                                    Additional notes
+                                </label>
+
+                                <textarea
+                                    id="orderNotes"
+                                    rows="4"
+                                    placeholder="Preferred phone color, storage option or other instructions"
+                                ></textarea>
+                            </div>
+
+                        </section>
+
+                        <label class="checkout-agreement">
+                            <input
+                                type="checkbox"
+                                id="termsAgreement"
+                                required
+                            >
+
+                            <span>
+                                I confirm that the order details are
+                                correct and agree to the store’s delivery,
+                                warranty and return policies.
+                            </span>
+                        </label>
+
+                        <button
+                            type="submit"
+                            class="checkout-submit-button"
+                            id="placeOrderButton"
+                        >
+                            <span id="placeOrderButtonText">
+                                Continue to Secure Payment
+                            </span>
+
+                            <i class="fa-solid fa-lock"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <!-- Order Summary -->
+                <aside class="order-summary">
+
+                    <div class="order-summary-card">
+
+                        <div class="summary-heading">
+                            <div>
+                                <span>Your order</span>
+                                <h2>Order Summary</h2>
+                            </div>
+
+                            <a href="index.html#phones">
+                                Edit Cart
+                            </a>
+                        </div>
+
+                        <div
+                            class="checkout-cart-items"
+                            id="checkoutCartItems"
+                        >
+                            <div
+                                class="checkout-empty-cart"
+                                id="checkoutEmptyCart"
+                            >
+                                <i class="fa-solid fa-bag-shopping"></i>
+
+                                <h3>Your cart is empty</h3>
+
+                                <p>
+                                    Add products before checking out.
+                                </p>
+
+                                <a
+                                    href="index.html#phones"
+                                    class="primary-button"
+                                >
+                                    Shop Products
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="coupon-box">
+                            <label for="couponCode">
+                                Discount code
+                            </label>
+
+                            <div>
+                                <input
+                                    type="text"
+                                    id="couponCode"
+                                    placeholder="Enter code"
+                                >
+
+                                <button
+                                    type="button"
+                                    id="applyCouponButton"
+                                >
+                                    Apply
+                                </button>
+                            </div>
+
+                            <small id="couponMessage"></small>
+                        </div>
+
+                        <div class="summary-totals">
+
+                            <div>
+                                <span>Subtotal</span>
+                                <strong id="summarySubtotal">
+                                    AED 0
+                                </strong>
+                            </div>
+
+                            <div>
+                                <span>Delivery</span>
+                                <strong id="summaryDelivery">
+                                    AED 0
+                                </strong>
+                            </div>
+
+                            <div
+                                class="discount-row"
+                                id="discountRow"
+                                hidden
+                            >
+                                <span>Discount</span>
+                                <strong id="summaryDiscount">
+                                    - AED 0
+                                </strong>
+                            </div>
+
+                            <div class="summary-total">
+                                <span>Total</span>
+
+                                <strong id="summaryTotal">
+                                    AED 0
+                                </strong>
+                            </div>
+
+                        </div>
+
+                        <div class="summary-benefits">
+
+                            <div>
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                                <span>
+                                    Secure hosted payment
+                                </span>
+                            </div>
+
+                            <div>
+                                <i class="fa-solid fa-truck-fast"></i>
+
+                                <span>
+                                    Delivery tracking support
+                                </span>
+                            </div>
+
+                            <div>
+                                <i class="fa-solid fa-headset"></i>
+
+                                <span>
+                                    Customer support available
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        <strong>NOVA</strong>
+                        <small>MOBILE</small>
+                    </span>
+                </a>
+
+                <p>
+                    New and used smartphones, accessories,
+                    repairs, delivery and trade-in services.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Shop</h3>
+
+                <a href="index.html#phones">
+                    New Phones
+                </a>
+
+                <a href="used.html">
+                    Used Phones
+                </a>
+
+                <a href="index.html#accessories">
+                    Accessories
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Services</h3>
+
+                <a href="index.html#repairs">
+                    Phone Repairs
+                </a>
+
+                <a href="index.html#trade-in">
+                    Trade-In
+                </a>
+
+                <a href="checkout.html">
+                    Delivery
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Information</h3>
+
+                <a href="#">Warranty Policy</a>
+                <a href="#">Return Policy</a>
+                <a href="#">Delivery Policy</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h3>Contact</h3>
+
+                <a href="tel:+971500000000">
+                    <i class="fa-solid fa-phone"></i>
+                    +971 50 000 0000
+                </a>
+
+                <a href="mailto:hello@novamobile.example">
+                    <i class="fa-solid fa-envelope"></i>
+                    hello@novamobile.example
+                </a>
+
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Abu Dhabi, UAE
+                </span>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>
+                © <span id="currentYear"></span> Nova Mobile.
+                All rights reserved.
+            </p>
+
+            <p>
+                Fictional portfolio project.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="notificationText">
+            Order updated.
+        </span>
+    </div>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
